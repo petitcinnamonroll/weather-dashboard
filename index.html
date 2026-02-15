@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Weather Dashboard</h1>
+    <button id="theme-toggle" class="theme-toggle" title="Toggle theme"></button>
+  </header>
+
+  <main>
+    <div id="city-grid" class="city-grid"></div>
+    <button id="add-city-btn" class="add-city-btn" title="Add a city">
+      <span>+</span>
+    </button>
+  </main>
+
+  <!-- Search Modal -->
+  <div id="search-modal" class="modal hidden">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <h2>Add a City</h2>
+      <input type="text" id="city-input" placeholder="Search for a city..." autocomplete="off">
+      <ul id="search-results" class="search-results"></ul>
+    </div>
+  </div>
+
+  <!-- Animated background container -->
+  <div id="weather-bg" class="weather-bg"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
